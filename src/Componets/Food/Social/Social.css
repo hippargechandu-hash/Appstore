@@ -1,0 +1,26 @@
+.app-list {
+  list-style: none;
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr); /* 4 columns */
+  grid-template-rows: repeat(2, auto);  /* 2 rows */
+
+  gap: 15px;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.app-item {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.app-icon {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
